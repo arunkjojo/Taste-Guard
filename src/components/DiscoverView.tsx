@@ -416,7 +416,8 @@ export const DiscoverView: React.FC<DiscoverViewProps> = ({ onOpenChefCard }) =>
 
             <div className="flex items-center gap-2 rounded-full border border-[#EAE6DF] bg-[#FAF9F6] p-1.5 pl-4">
               <input
-                type="search"
+                type="text"
+                enterKeyHint="search"
                 value={searchQuery}
                 onChange={(e) => handleSearchChange(e.target.value)}
                 placeholder='Try "more cheesy", "spicy", "salty", "mild"...'

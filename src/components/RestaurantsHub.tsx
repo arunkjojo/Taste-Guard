@@ -231,7 +231,8 @@ export const RestaurantsHub: React.FC<RestaurantsHubProps> = ({ onClose, onOpenC
           <div className="flex items-center gap-2 rounded-full border border-[#EAE6DF] bg-[#FAF9F6] px-4 py-1.5">
             <Search className="h-4 w-4 text-[#5E5F5D] shrink-0" aria-hidden="true" />
             <input
-              type="search"
+              type="text"
+              enterKeyHint="search"
               value={tasteInput}
               onChange={(e) => handleTasteInputChange(e.target.value)}
               placeholder='Type taste or food (e.g., "more cheesy", "spicy", "dosa", "mild")...'
