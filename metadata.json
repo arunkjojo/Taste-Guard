@@ -1,0 +1,6 @@
+{
+  "name": "TasteGuard",
+  "description": "Personalized allergen-safe food discovery, deterministic nutrition safety checks, live voice cooking companion, and offline chef cards.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
